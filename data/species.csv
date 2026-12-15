@@ -1,0 +1,41 @@
+code,common_name,scientific_name,family,sort_order
+snogoo,Snow Goose,Anser caerulescens,Anatidae,1
+cangoo,Canada Goose,Branta canadensis,Anatidae,2
+trusw,Trumpeter Swan,Cygnus buccinator,Anatidae,3
+wooduc,Wood Duck,Aix sponsa,Anatidae,4
+mallar,Mallard,Anas platyrhynchos,Anatidae,5
+comgol,Common Goldeneye,Bucephala clangula,Anatidae,6
+lotduc,Long-tailed Duck,Clangula hyemalis,Anatidae,7
+hoomer,Hooded Merganser,Lophodytes cucullatus,Anatidae,8
+wiltur,Wild Turkey,Meleagris gallopavo,Phasianidae,9
+comloo,Common Loon,Gavia immer,Gaviidae,10
+baleag,Bald Eagle,Haliaeetus leucocephalus,Accipitridae,11
+norhar,Northern Harrier,Circus hudsonius,Accipitridae,12
+coohaw,Cooper's Hawk,Astur cooperii,Accipitridae,13
+shshaw,Sharp-shinned Hawk,Accipiter striatus,Accipitridae,14
+rethaw,Red-tailed Hawk,Buteo jamaicensis,Accipitridae,15
+grhowl,Great Horned Owl,Bubo virginianus,Strigidae,16
+snoowl,Snowy Owl,Bubo scandiacus,Strigidae,17
+dowwoo,Downy Woodpecker,Dryobates pubescens,Picidae,18
+haiwoo,Hairy Woodpecker,Dryobates villosus,Picidae,19
+pilwoo,Pileated Woodpecker,Dryocopus pileatus,Picidae,20
+amekes,American Kestrel,Falco sparverius,Falconidae,21
+merlin,Merlin,Falco columbarius,Falconidae,22
+perfal,Peregrine Falcon,Falco peregrinus,Falconidae,23
+nshrik,Northern Shrike,Lanius borealis,Laniidae,24
+blujay,Blue Jay,Cyanocitta cristata,Corvidae,25
+canjay,Canada Jay,Perisoreus canadensis,Corvidae,26
+amecro,American Crow,Corvus brachyrhynchos,Corvidae,27
+bkcchi,Black-capped Chickadee,Poecile atricapillus,Paridae,28
+whbnut,White-breasted Nuthatch,Sitta carolinensis,Sittidae,29
+rebnut,Red-breasted Nuthatch,Sitta canadensis,Sittidae,30
+bnhcow,Brown-headed Cowbird,Molothrus ater,Icteridae,31
+norcar,Northern Cardinal,Cardinalis cardinalis,Cardinalidae,32
+amtspa,American Tree Sparrow,Spizelloides arborea,Passerellidae,33
+daejun,Dark-eyed Junco,Junco hyemalis,Passerellidae,34
+comred,Common Redpoll,Acanthis flammea,Fringillidae,35
+pinsis,Pine Siskin,Spinus pinus,Fringillidae,36
+amegfi,American Goldfinch,Spinus tristis,Fringillidae,37
+evegro,Evening Grosbeak,Coccothraustes vespertinus,Fringillidae,38
+snobun,Snow Bunting,Plectrophenax nivalis,Calcariidae,39
+laplon,Lapland Longspur,Calcarius lapponicus,Calcariidae,40

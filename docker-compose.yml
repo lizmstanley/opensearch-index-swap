@@ -1,0 +1,17 @@
+services:
+  opensearch:
+    image: "${OPENSEARCH_IMAGE:-opensearchproject/opensearch:3.10.0}"
+    container_name: opensearch-index-swap
+    environment:
+      discovery.type: single-node
+      # Local only: no TLS or auth, so the examples stay about the swap.
+      DISABLE_SECURITY_PLUGIN: "true"
+      DISABLE_INSTALL_DEMO_CONFIG: "true"
+      OPENSEARCH_JAVA_OPTS: "-Xms512m -Xmx512m"
+    ports:
+      - "127.0.0.1:${OPENSEARCH_PORT:-9210}:9200"
+    volumes:
+      - opensearch-data:/usr/share/opensearch/data
+
+volumes:
+  opensearch-data:
